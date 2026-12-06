@@ -46,13 +46,15 @@ def play_room():
 
         elif choice == "4":
             if has_key:
-                print()
+                print("-----------------------------------")
                 print("Hint: You already have the key!")
                 print("Try using it on the door.")
+                print("-----------------------------------")
             else:
-                print()
+                print("----------------------------------")
                 print("Hint: Look carefully around the room.")
                 print("Something might be hidden under the table.")
+                print("-----------------------------------")
 
         else:
             print()
