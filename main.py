@@ -22,10 +22,8 @@ def play_room():
 
         if choice == "1":
             if has_key:
-                print()
-                print("You use the key.")
-                print("The door opens!")
-                print("Congratulations! You escaped!")
+                print("You unlock the door and step outside.")
+                print("The mystery of the locked room is finally solved. You are free.")
 
                 return
             else:
